@@ -1,3 +1,5 @@
+Descriptions récupérées ici : https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides
+
 | Nom du champ                                           | Type de champ                | Type de donnée  | Description |
 |--------------------------------------------------------|------------------------------|-----------------|-------------|
 | titulaire_id_1                                         | Pas de type de champ         | Text           | Identifiant du titulaire |
