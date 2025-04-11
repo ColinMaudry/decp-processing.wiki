@@ -1,5 +1,5 @@
 # Actuellement - 2025-04-11 - #35 Normalisation tables
-![Diagram avancement](https://github.com/user-attachments/assets/aaf71823-1fea-4d2b-8252-8a6c4d36445d)
+![Diagram avancement](https://github.com/user-attachments/assets/55e567ff-0db6-4c87-b5e5-adc846f4817d)
 
 Lien vers le schéma sous dbdiagram : https://dbdiagram.io/d/Diagram-avancement-67f8b8214f7afba1843461cb
 ```
@@ -58,7 +58,7 @@ Table marche_titulaires {
   typeIdentifiant text
 }
 
-Ref marche_titulaires_marches: marche_titulaires.uid_marche > marches_publics.id
+Ref marche_titulaires_marches: marche_titulaires.uid_marche > marches_publics.uid
 Ref marche_titulaires_titulaires: marche_titulaires.titulaire_id > entreprise.id
 Ref marche_titulaires_titulaires: marche_titulaires.typeIdentifiant > entreprise.typeIdentifiant
 ```
