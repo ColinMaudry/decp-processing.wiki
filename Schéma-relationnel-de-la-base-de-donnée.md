@@ -1,4 +1,5 @@
-PDF : [DATALAB.-.V4.1 (1).pdf](https://github.com/user-attachments/files/19699773/DATALAB.-.V4.1.1.pdf)
+![DATALAB - V4](https://github.com/user-attachments/assets/bd894372-1b31-4b15-8587-f093938bf7e6)
+
 
 Lien vers le schéma sous dbdiagram : https://dbdiagram.io/d/DATALAB-V4-67f00d0c4f7afba18464f539
 
