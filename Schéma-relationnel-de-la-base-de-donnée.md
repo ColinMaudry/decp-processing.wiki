@@ -3,7 +3,7 @@
 
 https://dbdiagram.io/d/DATALAB-V4-67f00d0c4f7afba18464f539
 
-`
+```
 // Schéma
 // Utilisation de DBML : https://dbml.dbdiagram.io/docs
 
@@ -139,4 +139,4 @@ Ref acte_sous_traitance_sous_traitant: acte_sous_traitance.isSousTraitant > entr
 // }
 
 // Ref modifications_acte_sous_traitance_acte: modifications_acte_sous_traitance.acte_sous_traitance_id > acte_sous_traitance.id
-`
+```
