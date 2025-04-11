@@ -4,7 +4,7 @@
 https://dbdiagram.io/d/DATALAB-V4-67f00d0c4f7afba18464f539
 
 ```
-// Schéma
+// Schéma pour les marchés publics français
 // Utilisation de DBML : https://dbml.dbdiagram.io/docs
 
 // marchés publics - titulaires : N x N
