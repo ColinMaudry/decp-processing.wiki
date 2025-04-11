@@ -1,6 +1,6 @@
-[DATALAB.-.V4.1 (1).pdf](https://github.com/user-attachments/files/19699773/DATALAB.-.V4.1.1.pdf)
+PDF : [DATALAB.-.V4.1 (1).pdf](https://github.com/user-attachments/files/19699773/DATALAB.-.V4.1.1.pdf)
 
-https://dbdiagram.io/d/DATALAB-V4-67f00d0c4f7afba18464f539
+Lien vers le schéma sous dbdiagram : https://dbdiagram.io/d/DATALAB-V4-67f00d0c4f7afba18464f539
 
 ```
 // Schéma pour les marchés publics français
