@@ -6,10 +6,12 @@ Lien vers le schéma sous dbdiagram : https://dbdiagram.io/d/DATALAB-V4-67f00d0c
 // Schéma pour les marchés publics français
 // Utilisation de DBML : https://dbml.dbdiagram.io/docs
 
-// marchés publics - titulaires : N x N
-// marchés publics - acheteurs : N x 1
-// marchés publics - sous-traitants : N x 1
-// marchés publics - acte_sous_traitant : 1 x N
+// marchés publics - titulaires : N x N --> Dans entreprise
+// marchés publics - acheteurs : N x 1 --> Dans entreprise
+// marchés publics - sous-traitants : N x N
+// acte_sous_traitant : relie marchés public et sous-traitants (dans entreprises)
+// marchés_titulaire : relie marchés public et titulaires (dans entreprises)
+
 
 // Questions :
 // Le sous traitant est lié au titulaire ?
