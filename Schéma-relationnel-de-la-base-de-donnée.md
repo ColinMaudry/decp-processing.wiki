@@ -1,4 +1,68 @@
-# Actuellement
+# Actuellement - 2025-04-11 - #35 Normalisation tables
+![Diagram avancement](https://github.com/user-attachments/assets/aaf71823-1fea-4d2b-8252-8a6c4d36445d)
+
+Lien vers le schéma sous dbdiagram : https://dbdiagram.io/d/Diagram-avancement-67f8b8214f7afba1843461cb
+```
+// Schéma pour les marchés publics français
+// Utilisation de DBML : https://dbml.dbdiagram.io/docs
+
+// marchés publics - titulaires : N x N
+// marchés publics - acheteurs : N x 1
+// marchés publics - sous-traitants : N x 1
+// marchés publics - acte_sous_traitant : 1 x N
+
+Table marches_publics {
+  uid text [pk]
+  id text
+  nature text
+  acheteur_id text [not null] // Clé étrangère vers l'acheteur
+  objet text
+  montant float
+  codeCPV text
+  procedure text
+  dureeMois bigint
+  dateNotification date
+  datePublicationDonnees date
+  formePrix text
+  attributionAvance text
+  offresRecues bigint
+  marcheInnovant text
+  ccag text
+  sousTraitanceDeclaree text 
+  typeGroupementOperateurs text
+  tauxAvance float
+  origineUE text
+  origineFrance text
+  lieuExecution_code text
+  lieuExecution_typeCode text
+  idAccordCadre text
+}
+
+Table acheteurs {
+  id text [pk]
+  // D'autres attributs (nom, adresse, etc.) pourront être ajoutés
+}
+
+Ref marche_acheteurs: marches_publics.acheteur_id > acheteurs.id
+
+
+Table entreprise {
+  id text [pk] // idSousTraitant, titulaire_id
+  typeIdentifiant text
+  // Autres informations sur le titulaire si nécessaire
+}
+
+Table marche_titulaires {
+  uid_marche text [not null]
+  titulaire_id integer [not null]
+  typeIdentifiant text
+}
+
+Ref marche_titulaires_marches: marche_titulaires.uid_marche > marches_publics.id
+Ref marche_titulaires_titulaires: marche_titulaires.titulaire_id > entreprise.id
+Ref marche_titulaires_titulaires: marche_titulaires.typeIdentifiant > entreprise.typeIdentifiant
+```
+
 # Objectif
 ![DATALAB - V4](https://github.com/user-attachments/assets/bd894372-1b31-4b15-8587-f093938bf7e6)
 
