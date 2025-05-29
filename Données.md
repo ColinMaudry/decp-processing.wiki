@@ -2,7 +2,9 @@
 
 ## Données au formats officiels (MINEF)
 
-Publiées sur data.gouv.fr aux formats JSON et XML. Ces fichiers se basent sur le format officiel défini dans la réglementation et les [schémas de données associés](https://github.com/139bercy/format-commande-publique).
+Publiées sur data.gouv.fr aux formats JSON et XML. Ces fichiers se basent sur le format officiel défini dans 
+la [réglementation](https://github.com/ColinMaudry/decp-processing/wiki/Reglementation) et 
+les [schémas de données associés](https://github.com/139bercy/format-commande-publique).
 
 Ce sont les données utilisées comme source par decp-processing.
 
@@ -10,7 +12,7 @@ Ces données devraient réglementairement rassembler l'ensemble des marchés pub
 Mais ce n'est pas le cas, car :
 
 - le MINEF ne rassemble pas les données de toutes les plateformes de marchés ("profils d'acheteurs") 
-([détails](https://github.com/ColinMaudry/decp-processing/wiki/Profils-dacheteurs.md)), quand bien même elles publieraient des données
+([détails](https://github.com/ColinMaudry/decp-processing/wiki/Profils-dacheteurs)), quand bien même elles publieraient des données
 - au début, toutes les plateformes n'ont pas joué le jeu, certaines ont pas ou mal publié (Atexo en tête)
 - la réglementation autorise la non-publication des 
 marchés "dont la divulgation violerait un secret protégé par la loi ou porterait 
