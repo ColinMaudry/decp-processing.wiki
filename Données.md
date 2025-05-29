@@ -2,7 +2,7 @@
 
 ## Données au formats officiels (MINEF)
 
-Publiées sur data.gouv.fr aux formats JSON et XML. Ces fichiers se basent sur le format officiel défini dans la réglementation et les schémas de données associés.
+Publiées sur data.gouv.fr aux formats JSON et XML. Ces fichiers se basent sur le format officiel défini dans la réglementation et les [schémas de données associés](https://github.com/139bercy/format-commande-publique).
 
 Ce sont les données utilisées comme source par decp-processing.
 
