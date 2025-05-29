@@ -2,9 +2,6 @@
 
 ## Les textes utiles
 
-Ne sont renseignés ici que les textes actuellement en vigueur. En effet, 
-l'histoire de la vraie transparence des marchés publics, sous forme de données structurées, a commencé en 
-
 - [décret n°2022-767 du 2 mai 2022](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000045733739)
 - [arrêté ECOM2235715A du 22/12/2022 sur les données essentielles des marchés publics](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046850496)
 - [arrêté ECOM2235716A du 22/12/2022 sur les données essentielles des contrats de concesion](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046850535)
