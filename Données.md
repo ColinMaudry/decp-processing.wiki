@@ -8,6 +8,10 @@ Ce sont les données utilisées comme source par decp-processing.
 
 ➡️ [Données essentielles de la commande publique - fichiers consolidés](https://www.data.gouv.fr/fr/datasets/donnees-essentielles-de-la-commande-publique-fichiers-consolides/)
 
+Le schéma souffre de plusieurs petites et grosses anomalies listées [ici](https://github.com/ColinMaudry/decp-processing/issues/4).
+
+
+
 ## Données retraitées et publiées sur data.economie.gouv.fr (MINEF)
 
 Le Ministères des Finances (MINEF) retraite les données officielles et les publient sur son 
