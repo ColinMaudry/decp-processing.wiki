@@ -18,4 +18,4 @@ l'histoire de la vraie transparence des marchés publics, sous forme de données
 - [arrêté du 14 avril 2017, première version des DECP](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000034492587&categorieLien=id) (déjà à l'époque Colin accompagnait le MINEF)
 - [article de circonstance publié par la mission Etalab, avec pas mal de contexte](https://www.etalab.gouv.fr/la-transparence-de-la-commande-publique-se-transforme-au-service-de-lopen-data/)
 - Colin avait, un peu plus tard, écrit [un article](https://www.data.gouv.fr/fr/posts/le-point-sur-les-donnees-essentielles-de-la-commande-publique/) pour 
-faire le point sur l'application de l'arrêté et l'architecture de la récupération des données
+faire le point, en texte et en images, sur l'application de l'arrêté et l'architecture de la récupération des données

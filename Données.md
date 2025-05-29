@@ -16,6 +16,19 @@ Mais ce n'est pas le cas, car :
 marchés "dont la divulgation violerait un secret protégé par la loi ou porterait 
 atteinte à la sureté de l'Etat ou à la sécurité publique"
 
+Ces données sont publiées dans deux formats différents appelés 2019 et 2022, en rapport avec l'année de publication de 
+l'arrêté qui définit leur format (liste des arrêtés).
+
+- le fichier `decp-2019.json`, au format 2019, rassemble toutes les données publiées depuis le début des DECP (~ 2018)
+- les fichiers `decp-2024*.json` et postérieurs sont au format 2022, et leur nom indique la date de notification des marchés
+
+Au sein de ces fichiers, la présence et le format des champs fluctuent, d'où l'important de retraiter et redresser les 
+données avant de les exploiter.
+
+Enfin, ici on parle quasiment que de marchés publics, mais les DECP c'est aussi les données 
+des [contrats de concession](https://fr.wikipedia.org/wiki/Concession_de_service_public_en_France). 
+Un jour il faudra s'y atteler aussi !
+
 
 ➡️ [Données essentielles de la commande publique - fichiers consolidés](https://www.data.gouv.fr/fr/datasets/donnees-essentielles-de-la-commande-publique-fichiers-consolides/)
 
