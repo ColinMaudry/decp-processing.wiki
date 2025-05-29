@@ -15,7 +15,7 @@ données
 ## Un peu de contexte
 
 - [la commande publique, c'est quoi ?](https://github.com/ColinMaudry/decp-processing/wiki/La-commande-publique) 
-- [la réglementation](https://github.com/ColinMaudry/decp-processing/wiki/Règlementation)
+- [la règlementation](https://github.com/ColinMaudry/decp-processing/wiki/Règlementation)
 - [les données](https://github.com/ColinMaudry/decp-processing/wiki/Données)
 - [suivi des profils d'acheteurs](https://github.com/ColinMaudry/decp-processing/wiki/Profils-dacheteurs)
 - [à l'international](https://github.com/ColinMaudry/decp-processing/wiki/A-linternational)
