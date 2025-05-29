@@ -6,8 +6,7 @@ _____________________
 ⚠️ Ce suivi des plateformes n'est plus possible car
 
 - le MINEF a supprimé le champ "source" du format officiel des DECP dans la version 2022 (2.0)
-- le MINEF ne publie pas le code source de la consolidation des DECP
-
+- le MINEF ne publie plus le code source de la consolidation des DECP
 ______
 
 - [x] https://www.e-marchespublics.com/
