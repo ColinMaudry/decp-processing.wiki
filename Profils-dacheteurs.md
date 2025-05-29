@@ -27,7 +27,6 @@ ______
 
 ### Profils d'acheteur qui permettent le téléchargement en masse des DECP de leurs clients/membres, et dont les données ne sont pas encore consolidées par l'État
 
-
 - [ ] https://klekoon.com (voir #31 #32) ([512 acheteurs en 2019](https://www.data.gouv.fr/fr/datasets/declaration-profil-dacheteur-de-la-plateforme-klekoon/#resource-bce75f03-ba1a-476d-bcef-fb6805e104da))
 
 ### Profils d'acheteurs qui ne semblent pas permettre le téléchargement en masse des DECP de leurs clients/membres, et dont les données ne sont pas encore consolidées par l'État
