@@ -6,11 +6,20 @@ Publiées sur data.gouv.fr aux formats JSON et XML. Ces fichiers se basent sur l
 
 Ce sont les données utilisées comme source par decp-processing.
 
+Ces données devraient réglementairement rassembler l'ensemble des marchés publics passés en France depuis 2018, et ont le montant est inférieur à 25 000 euros puis 40 000 euros.
+Mais ce n'est pas le cas, car :
+
+- le MINEF ne rassemble pas les données de toutes les plateformes de marchés ("profils d'acheteurs") 
+([détails](https://github.com/ColinMaudry/decp-processing/wiki/Profils-dacheteurs.md)), quand bien même elles publieraient des données
+- au début, toutes les plateformes n'ont pas joué le jeu, certaines ont pas ou mal publié (Atexo en tête)
+- la réglementation autorise la non-publication des 
+marchés "dont la divulgation violerait un secret protégé par la loi ou porterait 
+atteinte à la sureté de l'Etat ou à la sécurité publique"
+
+
 ➡️ [Données essentielles de la commande publique - fichiers consolidés](https://www.data.gouv.fr/fr/datasets/donnees-essentielles-de-la-commande-publique-fichiers-consolides/)
 
 Le schéma souffre de plusieurs petites et grosses anomalies listées [ici](https://github.com/ColinMaudry/decp-processing/issues/4).
-
-
 
 ## Données retraitées et publiées sur data.economie.gouv.fr (MINEF)
 
