@@ -1,9 +1,10 @@
 Bienvenue dans le wiki de DECP processing !
 
-Ce wiki vise non seulement à comprendre les rouages de ce projet
-de tranformation des données de marchés publics, mais il vise également à donner
-des éléments de contexte pour mieux comprendre les enjeux de la publication de ces 
-données.
+Ce wiki vise à :
+
+- expliquer les rouages de ce projet de tranformation des données essentielles de la commande publique (DECP)
+- à donner des éléments de contexte pour mieux comprendre les enjeux de la publication de ces 
+données
 
 ## Ce que fait et produit decp-processing
 
