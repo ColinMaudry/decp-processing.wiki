@@ -1,0 +1,90 @@
+# Les données
+
+## Données au formats officiels (MINEF)
+
+Publiées sur data.gouv.fr aux formats JSON et XML. Ces fichiers se basent sur le format officiel défini dans la réglementation et les schémas de données associés.
+
+Ce sont les données utilisées comme source par decp-processing.
+
+➡️ [Données essentielles de la commande publique - fichiers consolidés](https://www.data.gouv.fr/fr/datasets/donnees-essentielles-de-la-commande-publique-fichiers-consolides/)
+
+## Données retraitées et publiées sur data.economie.gouv.fr (MINEF)
+
+Le Ministères des Finances (MINEF) retraite les données officielles et les publient sur son 
+portail Open Data [data.economie.gouv.fr](https://data.economie.gouv.fr).
+
+- ➡️ [Marchés publics version arrêté 2019](https://data.economie.gouv.fr/explore/dataset/decp-v3-marches-valides/table/?sort=datenotification)
+- ➡️ [Marchés publics version arrêté 2022](https://data.economie.gouv.fr/explore/dataset/decp-2022-marches-valides/table/)
+
+### Traitements appliqués aux données officielles
+
+Ces données sont publiées suite à un traitement par le MINEF. Le code source de ce traitement pour 
+les données au format 2022 est fermé, mais pour les données au format 2019 [il est ouvert](https://github.com/139bercy/decp-augmente). En voici quelques caractériques :
+
+Les [parties encadrées] sont les morceaux avec lesquels je (Colin) ne suis pas d'accord, et qui
+justifient l'utilisation des données aux formats officiels et non de ces données pour decp-processing.
+
+Dédoublonnage des marchés publics par un combinaison de ces champs :
+	- id
+	- date notification
+	- montant
+	- id acheteur
+	- id titulaire
+
+Un marché est considéré comme invalide si un de ces champs est vide :
+	- id
+	- acheteur id
+	- titulaire id
+	- montant
+	- [durée mois]
+- [seuls les trois premiers titulaires sont conservés, les autres sont supprimés]
+- séparation des marchés invalides des marchés valides
+- redressement des codes CPV à partir de [la nomenclature européenne](https://ted.europa.eu/fr/simap/cpv)
+- redressement de la date de notification (format puis [copie de la date de publication] si la date de notification est irrécupérable)
+- le montant est considéré comme invalide si
+	- supérieur à 3 milliards d'euros ou inférieur à un euro
+	- [s'il est supérieur à 100 millions et qu'il est constitué d'une suite de même chiffres autres que 0 (ex : 8 888 888)]
+	- s'il commence par "123456789"
+- l'identifiant du marché est invalide si le format réglementaire n'est pas respecté
+	- 4 caractères pour l'année de notification
+	- 1 à 10 caractères pour le numéro interne
+	- 2 caractères pour le numéro d'ordre de la modification
+	- regex de validation `^\d{4}[A-Z0-9]{1,10}\d{2}$`
+- le siret de l'acheteur et du premier titulaire ([pas les autres]) est invalide si le format officiel n'est pas respecté: 14 [chiffres] (il y a quelques SIRET avec des lettres, pour les bureauxd de poste par exemple)
+- la durée du marché, en mois, est invalide si elle est supérieure à [180 mois] (15 ans) ou égale à 0
+- **les marchés comportant au moins un champ invalide sont ajoutés aux marchés invalides et retirés des données valides**
+
+## Données publiées par Colin
+
+➡️ [Données essentielles de la commande publique consolidées (format tabulaire)](https://www.data.gouv.fr/fr/datasets/donnees-essentielles-de-la-commande-publique-consolidees-format-tabulaire/)
+
+Déployer chaque ressource (fichier de données) pour consulter sa documentation.
+
+## Données de la base SIRENE publiées par l'INSEE
+
+La base SIRENE, gérée et publiée par l'INSEE, répertorie toutes les entreprises et administrations publiques, avec pas mal de données publiques le concernant :
+adresse, typologie, taille, etc. Ces données sont très utiles pour enrichir les données sur les marchés publics grâce  à la clé commune : le SIRET.
+
+La base SIRENE décrit deux types d'objets : les unités légales, identifiées par un SIREN (9 chiffres), et les établissements (SIREN + 5 caractères) :
+
+- une **unité légale**, c'est la grosse maille, l'entreprise ou l'administration dans son ensemble : Commune de Rennes, Ministère de l'intérieur, Orange SA, etc.
+- un **établissement**, c'est une implantation géographique ou un service lié à une unité légale : le siège, des bureaux, une usine, un entrepôt, etc.
+
+Les DECP utilisant des SIRET pour identifier les acheteurs et les titulaires de marchés publics, nous pouvons récupérer à la fois les données de
+l'unité légale et de l'établissement pour chacun de ces acteurs.
+
+### Données de la base SIRENE publiées par l'INSEE
+
+Il s'agit des données officielles des unités légales et des établissements, 
+ainsi que la précieuse documentation pour comprendre chaque champ.
+
+➡️ [Base Sirene des entreprises et de leurs établissements (SIREN, SIRET)](https://www.data.gouv.fr/fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/)
+
+### Données de la base SIRENE publiées par Etalab
+
+La mission Etalab, dépendant des services du Premier Ministre, republie les données des établissements avec des données de 
+géolocalisation et avec une découpe par département.
+
+➡️ [Base SIRENE des établissements (SIRET) - géolocalisée avec la Base d'Adresse Nationale (BAN)](https://www.data.gouv.fr/fr/datasets/base-sirene-des-etablissements-siret-geolocalisee-avec-la-base-dadresse-nationale-ban/)
+
+## Annuaires des administrations
