@@ -1,5 +1,7 @@
 # Suivi des profils d'acheteurs
 
+Un profil d'acheteur, aussi appelé plateforme de marché, est une application Web qui permet aux acheteurs publics de publier leurs appels d'offres, de recueillir des candidatures et de gérer l'attribution des marchés publics. Certains profils d'acheteurs proposent davantage de fonctionnalités, comme la gestion de la planification (avant l'appel d'offres) et de l'exécution du marché (après l'attribution).
+
 ### Profils d'acheteur dont les données sont consolidées par l'État
 
 _____________________
