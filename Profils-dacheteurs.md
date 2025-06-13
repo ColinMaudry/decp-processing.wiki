@@ -7,10 +7,12 @@ Jusqu'au 1er janvier 2024 et l'entrée en vigueur de l'arrêté de 2022, la publ
 ### Profils d'acheteur dont les données sont consolidées par l'État
 
 _____________________
-⚠️ Ce suivi des plateformes n'est plus possible car
+⚠️ Ce suivi des plateformes est plus compliqué car
 
 - le MINEF a supprimé le champ "source" du format officiel des DECP dans la version 2022 (2.0)
 - le MINEF ne publie plus le code source de la consolidation des DECP
+
+Tentative d'y remédier [ici](https://github.com/ColinMaudry/decp-processing/issues/57).
 ______
 
 - [x] https://www.e-marchespublics.com/
