@@ -8,6 +8,8 @@ les [schémas de données associés](https://github.com/139bercy/format-commande
 
 Ce sont les données utilisées comme source par decp-processing.
 
+Le code source qui procède à la consolidation est maintenu par la Direction des Affaires Juridiques et se trouve [ici](https://github.com/139bercy/decp-arr2022).
+
 Ces données devraient réglementairement rassembler l'ensemble des marchés publics passés en France depuis 2018, et ont le montant est inférieur à 25 000 euros puis 40 000 euros.
 Mais ce n'est pas le cas, car :
 
