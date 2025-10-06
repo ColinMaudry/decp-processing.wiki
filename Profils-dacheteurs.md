@@ -1,7 +1,5 @@
 # Suivi des profils d'acheteurs
 
-⚠️ mise à jour en cours, recensement sur data.gouv.fr des [données des plateformes Atexo](https://www.data.gouv.fr/organizations/atexo-decp/datasets)
-
 Un profil d'acheteur, aussi appelé plateforme de marché, est une application Web qui permet aux acheteurs publics de publier leurs appels d'offres, de recueillir des candidatures et de gérer l'attribution des marchés publics. Certains profils d'acheteurs proposent davantage de fonctionnalités, comme la gestion de la planification (avant l'appel d'offres) et de l'exécution du marché (après l'attribution).
 
 Jusqu'au 1er janvier 2024 et l'entrée en vigueur de l'arrêté de 2022, la publication des données devait se faire sur les profils d'acheteurs. Depuis le 1er janvier 2024, les acheteurs doivent se débrouiller pour que leur profil d'acheteur publie leurs données sur data.gouv.fr (exemple : [les données publiées par l'éditeur Atexo](https://www.data.gouv.fr/fr/organizations/atexo-decp/)).
