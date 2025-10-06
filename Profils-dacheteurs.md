@@ -12,13 +12,9 @@ Jusqu'au 1er janvier 2024 et l'entrée en vigueur de l'arrêté de 2022, la publ
 - [x] https://achatpublic.com (via le service DUME de l'AIFE)
   - [x] [Plateforme de la région Auvergne-Rhône-Alpes](https://marchespublics.auvergnerhonealpes.eu) (achatpublic.com, vérifié ✅ )
 - [x] https://www.marches-publics.gouv.fr (PLACE, via le service DUME de l'AIFE)
-- [x] https://marches-publics.info (AWS, (https://github.com/139bercy/decp-rama/pull/75)). Les marchés des plateforme suivantes sont agrégés par https://marches-publics.info, et donc potentiellement dans les DECP :
-  - [x] https://agysoft.marches-publics.info
-  - [x] http://commandepublique.ha-py.fr
-  - [x] http://www.pro-marchespublics.com
-  - [x] http://achats.regioncentre-valdeloire.fr
-  - [x] http://ladepeche-marchespublics.fr
 - [x] https://www.xmarches.fr
+
+L'État récupère l'essentiel des données consolidées via la DGFiP et son [protocole PESv2](https://www.collectivites-locales.gouv.fr/finances-locales/le-protocole-dechange-standard-pes), via une initiative individuelle des acheteurs. Ces données sont également présentes sur des profils d'acheteur, mais on ne peut pas savoir lesquels.
 
 
 ➡️ [Statistiques par source](https://139bercy.github.io/decp-monitoring/) (hors ligne)
@@ -28,6 +24,15 @@ Jusqu'au 1er janvier 2024 et l'entrée en vigueur de l'arrêté de 2022, la publ
 - [ ] https://klekoon.com (voir #31 #32) ([512 acheteurs en 2019](https://www.data.gouv.fr/fr/datasets/declaration-profil-dacheteur-de-la-plateforme-klekoon/#resource-bce75f03-ba1a-476d-bcef-fb6805e104da))
 
 ### Profils d'acheteurs dont les données sont sur data.gouv.fr mais qui ne sont pas consolidées par l'État
+
+- [ ] https://marches-publics.info (AWS, (https://github.com/139bercy/decp-rama/pull/75)). Les marchés des plateforme suivantes sont agrégés par https://marches-publics.info, et donc potentiellement dans les DECP :
+  - [ ] https://agysoft.marches-publics.info
+  - [ ] http://commandepublique.ha-py.fr
+  - [ ] http://www.pro-marchespublics.com
+  - [ ] http://achats.regioncentre-valdeloire.fr
+  - [ ] http://ladepeche-marchespublics.fr
+
+Seule une partie des données des portails AWS est récupérée, la plus ancienne. Les données récentes ne sont pas récupérées car AWS ne les publie pas.
 
 - [ ] https://marches.ternum-bfc.fr/ (ARNIA BFC, profil d'acheteur principal de Bourgogne Franche Comté)
 - [ ] [marches.maximilien.fr](http://marches.maximilien.fr/?page=entreprise.EntrepriseRechercherListeMarches)  (Profil d'acheteur principal d'Ile-de-France)
