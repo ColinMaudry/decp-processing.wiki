@@ -11,12 +11,7 @@ Jusqu'au 1er janvier 2024 et l'entrée en vigueur de l'arrêté de 2022, la publ
 
 L'État récupère l'essentiel des données consolidées via la DGFiP et son [protocole PESv2](https://www.collectivites-locales.gouv.fr/finances-locales/le-protocole-dechange-standard-pes), via une initiative individuelle des acheteurs. Ces données sont également présentes sur des profils d'acheteur, mais on ne peut pas savoir lesquels.
 
-
-➡️ [Statistiques par source](https://139bercy.github.io/decp-monitoring/) (hors ligne)
-
-### Profils d'acheteur qui permettent le téléchargement en masse des DECP de leurs clients/membres, et dont les données ne sont pas encore consolidées par l'État
-
-- [ ] https://klekoon.com (voir #31 #32) ([512 acheteurs en 2019](https://www.data.gouv.fr/fr/datasets/declaration-profil-dacheteur-de-la-plateforme-klekoon/#resource-bce75f03-ba1a-476d-bcef-fb6805e104da))
+➡️ [Statistiques par source](https://decp.info/statistiques)
 
 ### Profils d'acheteurs dont les données sont sur data.gouv.fr mais qui ne sont pas consolidées par l'État
 
@@ -38,6 +33,7 @@ Seule une partie des données des portails PLACE, achatpublic.com et AWS est ré
 
 - ~~https://centraledesmarches.com~~ (aggrégateur, pas profil d'acheteur)
 - [ ] https://www.marches-securises.fr/
+- [ ] https://klekoon.com (voir #31 #32) ([512 acheteurs en 2019](https://www.data.gouv.fr/fr/datasets/declaration-profil-dacheteur-de-la-plateforme-klekoon/#resource-bce75f03-ba1a-476d-bcef-fb6805e104da))
 - [ ] https://e-marches06.fr/
 - [ ] https://www.amf28.org/
 - [ ] https://centreofficielles.com
