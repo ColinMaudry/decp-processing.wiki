@@ -47,5 +47,5 @@ Seule une partie des données des portails PLACE, achatpublic.com et AWS est ré
 - [ ] https://agglo-limoges.e-marchespublics.com (Dematis)
 - [ ] http://cde12.e-marchespublics.com (Dematis)
 - [ ] https://dce.groupe-ada.com
-- [ ] [Plateforme de la région Occitanie](https://marchespublics.laregion.fr) (AWS, à vérifier)
+- [ ] [Plateforme de la région Occitanie](https://marchespublics.laregion.fr) (AWS)
 - [ ] [Plateforme du départment du Nord](https://lenord.marches-publics.info/) (AWS)
