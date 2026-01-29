@@ -2,15 +2,17 @@
 
 ## Données au formats officiels (MINEF)
 
-Publiées sur data.gouv.fr aux formats JSON et XML. Ces fichiers se basent sur le format officiel défini dans 
+[Sur data.gouv.fr](https://www.data.gouv.fr/datasets/donnees-essentielles-de-la-commande-publique-fichiers-consolides)
+
+Ces fichiers se basent sur le format officiel défini dans 
 la [réglementation](https://github.com/ColinMaudry/decp-processing/wiki/Règlementation) et 
-les [schémas de données associés](https://github.com/139bercy/format-commande-publique).
+les [schémas de données associés](https://github.com/139bercy/format-commande-publique). Le code source qui procède à la consolidation est maintenu par la Direction des Affaires Juridiques et se trouve [ici](https://github.com/139bercy/decp-arr2022).
 
-Ce sont les données utilisées comme source par decp-processing.
+Ces données ont malheureusement historiquement une qualité technique très variable, ce projet ne s'appuie donc pas dessus et récupère les données à la source directement via l'Open Data des producteurs ou via un scraping. La liste des sources utilisées est [ici](https://decp.info/a-propos#sources).
 
-Le code source qui procède à la consolidation est maintenu par la Direction des Affaires Juridiques et se trouve [ici](https://github.com/139bercy/decp-arr2022).
 
-Ces données devraient réglementairement rassembler l'ensemble des marchés publics passés en France depuis 2018, et ont le montant est inférieur à 25 000 euros puis 40 000 euros.
+Ces données devraient réglementairement rassembler l'ensemble des marchés publics passés en France depuis 2018, et dont le montant est inférieur à 25 000 euros puis 40 000 euros.
+
 Mais ce n'est pas le cas, car :
 
 - le MINEF ne rassemble pas les données de toutes les plateformes de marchés ("profils d'acheteurs") 
@@ -49,7 +51,7 @@ portail Open Data [data.economie.gouv.fr](https://data.economie.gouv.fr).
 ### Traitements appliqués aux données officielles
 
 Ces données sont publiées suite à un traitement par le MINEF. Le code source de ce traitement pour 
-les données au format 2022 est fermé, mais pour les données au format 2019 [il est ouvert](https://github.com/139bercy/decp-augmente). En voici quelques caractériques :
+les données au format 2022 est fermé, mais pour les données au format 2019 [il est ouvert](https://github.com/139bercy/decp-augmente). En voici quelques caractéristiques :
 
 Les [parties encadrées] sont les morceaux avec lesquels je (Colin) ne suis pas d'accord, et qui
 justifient l'utilisation des données aux formats officiels et non de ces données pour decp-processing.
@@ -80,11 +82,11 @@ Un marché est considéré comme invalide si un de ces champs est vide :
 	- 1 à 10 caractères pour le numéro interne
 	- 2 caractères pour le numéro d'ordre de la modification
 	- regex de validation `^\d{4}[A-Z0-9]{1,10}\d{2}$`
-- le siret de l'acheteur et du premier titulaire ([pas les autres]) est invalide si le format officiel n'est pas respecté: 14 [chiffres] (il y a quelques SIRET avec des lettres, pour les bureauxd de poste par exemple)
+- le siret de l'acheteur et du premier titulaire ([pas les autres]) est invalide si le format officiel n'est pas respecté: 14 [chiffres] (il y a quelques SIRET avec des lettres, pour les bureaux de poste par exemple)
 - la durée du marché, en mois, est invalide si elle est supérieure à [180 mois] (15 ans) ou égale à 0
 - **les marchés comportant au moins un champ invalide sont ajoutés aux marchés invalides et retirés des données valides**
 
-## Données publiées par Colin
+## Données publiées par moi via decp-processing
 
 ➡️ [Données essentielles de la commande publique consolidées (format tabulaire)](https://www.data.gouv.fr/fr/datasets/donnees-essentielles-de-la-commande-publique-consolidees-format-tabulaire/)
 
@@ -103,11 +105,6 @@ La base SIRENE décrit deux types d'objets : les unités légales, identifiées 
 Les DECP utilisant des SIRET pour identifier les acheteurs et les titulaires de marchés publics, nous pouvons récupérer à la fois les données de
 l'unité légale et de l'établissement pour chacun de ces acteurs.
 
-### Données de la base SIRENE publiées par l'INSEE
-
-Il s'agit des données officielles des unités légales et des établissements, 
-ainsi que la précieuse documentation pour comprendre chaque champ.
-
 ➡️ [Base Sirene des entreprises et de leurs établissements (SIREN, SIRET)](https://www.data.gouv.fr/fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/)
 
 ### Données de la base SIRENE publiées par Etalab
@@ -116,5 +113,3 @@ La mission Etalab, dépendant des services du Premier Ministre, republie les don
 géolocalisation et avec une découpe par département.
 
 ➡️ [Base SIRENE des établissements (SIRET) - géolocalisée avec la Base d'Adresse Nationale (BAN)](https://www.data.gouv.fr/fr/datasets/base-sirene-des-etablissements-siret-geolocalisee-avec-la-base-dadresse-nationale-ban/)
-
-## Annuaires des administrations
