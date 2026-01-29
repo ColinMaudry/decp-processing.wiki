@@ -2,8 +2,6 @@
 
 ## Données au formats officiels (MINEF)
 
-[Sur data.gouv.fr](https://www.data.gouv.fr/datasets/donnees-essentielles-de-la-commande-publique-fichiers-consolides)
-
 Ces fichiers se basent sur le format officiel défini dans 
 la [réglementation](https://github.com/ColinMaudry/decp-processing/wiki/Règlementation) et 
 les [schémas de données associés](https://github.com/139bercy/format-commande-publique). Le code source qui procède à la consolidation est maintenu par la Direction des Affaires Juridiques et se trouve [ici](https://github.com/139bercy/decp-arr2022).
